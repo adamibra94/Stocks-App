@@ -6,6 +6,29 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		662A457E2F130474001039E9 /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 662A457D2F13046E001039E9 /* WelcomeView.swift */; };
+		66549F192F130AA600387B52 /* LogoHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66549F182F130A9D00387B52 /* LogoHeaderView.swift */; };
+		66C0BC082F0DBB6000F694CF /* WatchlistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C0BC002F0DBB6000F694CF /* WatchlistView.swift */; };
+		66C0BC092F0DBB6000F694CF /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C0BC012F0DBB6000F694CF /* ContentView.swift */; };
+		66C0BC0A2F0DBB6000F694CF /* Stock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C0BC052F0DBB6000F694CF /* Stock.swift */; };
+		66C0BC0B2F0DBB6000F694CF /* Quote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C0BC042F0DBB6000F694CF /* Quote.swift */; };
+		66C0BC0C2F0DBB6000F694CF /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C0BBFF2F0DBB6000F694CF /* SearchView.swift */; };
+		66C0BC182F0DBE3500F694CF /* Secrets.plist in Resources */ = {isa = PBXBuildFile; fileRef = 66C0BC172F0DBE3500F694CF /* Secrets.plist */; };
+		66C0BC1E2F0DC33800F694CF /* FinnhubSearchDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C0BC1D2F0DC33000F694CF /* FinnhubSearchDTO.swift */; };
+		66C0BC202F0DC34800F694CF /* FinnhubQuoteDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C0BC1F2F0DC33B00F694CF /* FinnhubQuoteDTO.swift */; };
+		66C0BC272F0DC4F900F694CF /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = 66C0BC262F0DC4F000F694CF /* .gitignore */; };
+		66C0BC282F0DC7EC00F694CF /* SearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C0BC232F0DC36100F694CF /* SearchViewModel.swift */; };
+		66C0BC292F0DC81000F694CF /* MarketDataAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C0BC1B2F0DC2D700F694CF /* MarketDataAPI.swift */; };
+		66C0BC2A2F0DC81700F694CF /* FinnhubClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C0BC1C2F0DC2E600F694CF /* FinnhubClient.swift */; };
+		66C0BC2B2F0DC84200F694CF /* Secrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C0BC1A2F0DC2C000F694CF /* Secrets.swift */; };
+		66C0BC2D2F0DCAF100F694CF /* StockDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C0BC2C2F0DCAE800F694CF /* StockDetailView.swift */; };
+		66C0BC3B2F0DD42300F694CF /* StockDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C0BC3A2F0DD41800F694CF /* StockDetailViewModel.swift */; };
+		66C0BC3D2F0DD5C900F694CF /* CompanyProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C0BC3C2F0DD5C100F694CF /* CompanyProfile.swift */; };
+		66C0BC3F2F11146600F694CF /* WatchlistManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C0BC3E2F11145F00F694CF /* WatchlistManager.swift */; };
+		66C0BC412F11169000F694CF /* FinnhubCompanyProfileDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C0BC402F11169000F694CF /* FinnhubCompanyProfileDTO.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		66C0BBBE2F0DBA7700F694CF /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,9 +47,29 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		662A457D2F13046E001039E9 /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+		66549F182F130A9D00387B52 /* LogoHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogoHeaderView.swift; sourceTree = "<group>"; };
 		66C0BBB02F0DBA7600F694CF /* Stocks.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Stocks.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		66C0BBBD2F0DBA7700F694CF /* StocksTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StocksTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		66C0BBC72F0DBA7700F694CF /* StocksUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StocksUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		66C0BBFF2F0DBB6000F694CF /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		66C0BC002F0DBB6000F694CF /* WatchlistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchlistView.swift; sourceTree = "<group>"; };
+		66C0BC012F0DBB6000F694CF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		66C0BC042F0DBB6000F694CF /* Quote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Quote.swift; sourceTree = "<group>"; };
+		66C0BC052F0DBB6000F694CF /* Stock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stock.swift; sourceTree = "<group>"; };
+		66C0BC172F0DBE3500F694CF /* Secrets.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Secrets.plist; sourceTree = "<group>"; };
+		66C0BC1A2F0DC2C000F694CF /* Secrets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Secrets.swift; sourceTree = "<group>"; };
+		66C0BC1B2F0DC2D700F694CF /* MarketDataAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketDataAPI.swift; sourceTree = "<group>"; };
+		66C0BC1C2F0DC2E600F694CF /* FinnhubClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinnhubClient.swift; sourceTree = "<group>"; };
+		66C0BC1D2F0DC33000F694CF /* FinnhubSearchDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinnhubSearchDTO.swift; sourceTree = "<group>"; };
+		66C0BC1F2F0DC33B00F694CF /* FinnhubQuoteDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinnhubQuoteDTO.swift; sourceTree = "<group>"; };
+		66C0BC232F0DC36100F694CF /* SearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewModel.swift; sourceTree = "<group>"; };
+		66C0BC262F0DC4F000F694CF /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
+		66C0BC2C2F0DCAE800F694CF /* StockDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StockDetailView.swift; sourceTree = "<group>"; };
+		66C0BC3A2F0DD41800F694CF /* StockDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StockDetailViewModel.swift; sourceTree = "<group>"; };
+		66C0BC3C2F0DD5C100F694CF /* CompanyProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanyProfile.swift; sourceTree = "<group>"; };
+		66C0BC3E2F11145F00F694CF /* WatchlistManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchlistManager.swift; sourceTree = "<group>"; };
+		66C0BC402F11169000F694CF /* FinnhubCompanyProfileDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinnhubCompanyProfileDTO.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,10 +118,16 @@
 		66C0BBA72F0DBA7600F694CF = {
 			isa = PBXGroup;
 			children = (
+				66C0BC262F0DC4F000F694CF /* .gitignore */,
+				66C0BC192F0DBE6500F694CF /* Resources */,
 				66C0BBB22F0DBA7600F694CF /* Stocks */,
 				66C0BBC02F0DBA7700F694CF /* StocksTests */,
 				66C0BBCA2F0DBA7700F694CF /* StocksUITests */,
 				66C0BBB12F0DBA7600F694CF /* Products */,
+				66C0BBFD2F0DBB6000F694CF /* Services */,
+				66C0BBFE2F0DBB6000F694CF /* ViewModels */,
+				66C0BC022F0DBB6000F694CF /* Views */,
+				66C0BC072F0DBB6000F694CF /* Models */,
 			);
 			sourceTree = "<group>";
 		};
@@ -90,6 +139,76 @@
 				66C0BBC72F0DBA7700F694CF /* StocksUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		66C0BBFD2F0DBB6000F694CF /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				66C0BC1C2F0DC2E600F694CF /* FinnhubClient.swift */,
+				66C0BC1B2F0DC2D700F694CF /* MarketDataAPI.swift */,
+				66C0BC1A2F0DC2C000F694CF /* Secrets.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		66C0BBFE2F0DBB6000F694CF /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				66C0BC3E2F11145F00F694CF /* WatchlistManager.swift */,
+				66C0BC3A2F0DD41800F694CF /* StockDetailViewModel.swift */,
+				66C0BC232F0DC36100F694CF /* SearchViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		66C0BC022F0DBB6000F694CF /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				66549F182F130A9D00387B52 /* LogoHeaderView.swift */,
+				662A457D2F13046E001039E9 /* WelcomeView.swift */,
+				66C0BC2C2F0DCAE800F694CF /* StockDetailView.swift */,
+				66C0BBFF2F0DBB6000F694CF /* SearchView.swift */,
+				66C0BC002F0DBB6000F694CF /* WatchlistView.swift */,
+				66C0BC012F0DBB6000F694CF /* ContentView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		66C0BC032F0DBB6000F694CF /* DTO */ = {
+			isa = PBXGroup;
+			children = (
+				66C0BC402F11169000F694CF /* FinnhubCompanyProfileDTO.swift */,
+				66C0BC1F2F0DC33B00F694CF /* FinnhubQuoteDTO.swift */,
+				66C0BC1D2F0DC33000F694CF /* FinnhubSearchDTO.swift */,
+			);
+			path = DTO;
+			sourceTree = "<group>";
+		};
+		66C0BC062F0DBB6000F694CF /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				66C0BC3C2F0DD5C100F694CF /* CompanyProfile.swift */,
+				66C0BC042F0DBB6000F694CF /* Quote.swift */,
+				66C0BC052F0DBB6000F694CF /* Stock.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		66C0BC072F0DBB6000F694CF /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				66C0BC032F0DBB6000F694CF /* DTO */,
+				66C0BC062F0DBB6000F694CF /* Domain */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		66C0BC192F0DBE6500F694CF /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				66C0BC172F0DBE3500F694CF /* Secrets.plist */,
+			);
+			path = Resources;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -212,6 +331,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				66C0BC182F0DBE3500F694CF /* Secrets.plist in Resources */,
+				66C0BC272F0DC4F900F694CF /* .gitignore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -236,6 +357,24 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				66C0BC2D2F0DCAF100F694CF /* StockDetailView.swift in Sources */,
+				66C0BC1E2F0DC33800F694CF /* FinnhubSearchDTO.swift in Sources */,
+				66C0BC082F0DBB6000F694CF /* WatchlistView.swift in Sources */,
+				66C0BC3F2F11146600F694CF /* WatchlistManager.swift in Sources */,
+				66C0BC2A2F0DC81700F694CF /* FinnhubClient.swift in Sources */,
+				66C0BC092F0DBB6000F694CF /* ContentView.swift in Sources */,
+				66C0BC0A2F0DBB6000F694CF /* Stock.swift in Sources */,
+				66C0BC3D2F0DD5C900F694CF /* CompanyProfile.swift in Sources */,
+				66549F192F130AA600387B52 /* LogoHeaderView.swift in Sources */,
+				66C0BC282F0DC7EC00F694CF /* SearchViewModel.swift in Sources */,
+				66C0BC412F11169000F694CF /* FinnhubCompanyProfileDTO.swift in Sources */,
+				66C0BC3B2F0DD42300F694CF /* StockDetailViewModel.swift in Sources */,
+				66C0BC292F0DC81000F694CF /* MarketDataAPI.swift in Sources */,
+				66C0BC0B2F0DBB6000F694CF /* Quote.swift in Sources */,
+				662A457E2F130474001039E9 /* WelcomeView.swift in Sources */,
+				66C0BC0C2F0DBB6000F694CF /* SearchView.swift in Sources */,
+				66C0BC2B2F0DC84200F694CF /* Secrets.swift in Sources */,
+				66C0BC202F0DC34800F694CF /* FinnhubQuoteDTO.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -395,6 +534,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SPJNYH3NQX;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -422,6 +562,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SPJNYH3NQX;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;

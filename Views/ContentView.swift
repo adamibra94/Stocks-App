@@ -10,14 +10,15 @@ import SwiftUI
 struct ContentView: View {
     var body: some View {
         TabView {
-            WatchlistView()
-                .tabItem {
-                    Label("Watchlist", systemImage: "star.fill")
-                }
-
+            
             SearchView()
                 .tabItem {
                     Label("Search", systemImage: "magnifyingglass")
+                }
+            
+            WatchlistView()
+                .tabItem {
+                    Label("Watchlist", systemImage: "star.fill")
                 }
         }
     }

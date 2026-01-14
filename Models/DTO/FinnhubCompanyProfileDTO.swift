@@ -1,3 +1,10 @@
+//
+//  FinnhubCompanyProfileDTO.swift
+//  Stocks
+//
+//  Created by Adam Ibragimov on 09.01.26.
+//
+
 import Foundation
 
 struct FinnhubCompanyProfileDTO: Codable {
@@ -7,7 +14,6 @@ struct FinnhubCompanyProfileDTO: Codable {
     let name: String?
     let ticker: String?
     let isin: String?
-    // Das hier hat gefehlt:
     let logo: String?
     let weburl: String?
 }
